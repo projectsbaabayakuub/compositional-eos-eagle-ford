@@ -1,0 +1,40 @@
+# MATLAB generated files
+*.asv
+*.m~
+*.autosave
+
+# MEX files
+*.mex*
+
+# Simulink generated files
+*.slxc
+slprj/
+
+# MATLAB code generation
+codegen/
+
+# MATLAB data files (uncomment if you want to ignore)
+# *.mat
+
+# MRST output
+output/
+results/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp

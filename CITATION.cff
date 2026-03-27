@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+title: "Compositional EOS Modeling for Eagle Ford Shale"
+type: software
+authors:
+  - family-names: "Abdul-Muumin"
+    given-names: "Baaba-Ya'kuub"
+    orcid: ""
+    affiliation: "Kwame Nkrumah University of Science and Technology"
+repository-code: "https://github.com/projectsbaabayakuub/compositional-eos-eagle-ford"
+url: "https://github.com/projectsbaabayakuub/compositional-eos-eagle-ford"
+abstract: >-
+  A 14-component Peng-Robinson equation of state (EOS) model calibrated to 
+  NETL Eagle Ford benchmark targets for CO2-EOR and sequestration research 
+  in unconventional shale reservoirs. Implemented in MATLAB using the MRST 
+  framework, validated against bubble point pressure (~3456 psia), GOR 
+  (~1200 scf/STB), Bo (~1.64 RB/STB), and API gravity (~43°).
+keywords:
+  - equation of state
+  - Peng-Robinson
+  - compositional modeling
+  - Eagle Ford shale
+  - CO2 sequestration
+  - enhanced oil recovery
+  - reservoir simulation
+  - MRST
+  - unconventional reservoirs
+  - PVT modeling
+license: MIT
+version: "1.0.0"
+date-released: "2026-03-27"
+references:
+  - type: report
+    title: "Reservoir Simulation of Enhanced Tight Oil Recovery: Eagle Ford Shale"
+    authors:
+      - family-names: "Kuuskraa"
+        given-names: "Vello A."
+      - family-names: "Oudinot"
+        given-names: "Anne"
+      - family-names: "Koperna"
+        given-names: "George J."
+        suffix: "Jr."
+    institution: "National Energy Technology Laboratory (NETL)"
+    year: 2019
